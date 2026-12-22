@@ -1,0 +1,10 @@
+{
+  "name": "Florida SunState Land Clearing & Services LLC",
+  "description": "Florida SunState Land Clearing & Services LLC | Forestry Mulching, Land Clearing & Demolition — Hudson, FL\n9026 Denton Ave, Hudson, FL 34667 · (813) 527-5076\nForestry Mulching • Land Clearing • Brush Clearing • Demolition • Free Estimates",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
